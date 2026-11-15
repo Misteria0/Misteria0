@@ -6,7 +6,7 @@
   <tr>
     <!-- Large-->
     <td valign="middle" width="35%">
-        <img src="https://github.com/user-attachments/assets/dce3dd29-787e-48a1-9073-1a70aa162785" alt="Screenshot_2026-08-12_5 17 40_AM-removebg-preview" width="95%">
+        <img src="https://github.com/user-attachments/assets/d7332611-fc7f-4144-8304-9c200fd060a7" alt="upscalemedia-transformed" width="95%">
       </a>
     </td>
     <!-- Space  -->
